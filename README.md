@@ -1,16 +1,68 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Aditya Pratap Singh</h1>
+<h3 align="center">🚀 Full Stack Developer | Passionate Problem Solver </h3>
 
-<!--
-**AdityaPratapSingh101/AdityaPratapSingh101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AdityaPratpSingh101&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/AdityaPratpSingh101?label=Followers&style=social" alt="Followers" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧑‍💻 About Me
+
+- 💡 I love building full-stack web applications and solving real-world problems with clean and scalable code.  
+- 🌱 Currently learning: *Spring Boot*  
+- 💬 Ask me about *Web Development, REST APIs, and software architecture*  
+- 📫 How to reach me: *singhadityapratap1004@gmail.com*  
+- 🌐 Portfolio: [your-portfolio-link](https://your-portfolio-link.com)  
+
+---
+
+### 🛠 Tech Stack
+
+#### Frontend:
+![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react)
+
+
+#### Backend:
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![JSP](https://img.shields.io/badge/-JSP-007396?style=flat&logo=java&logoColor=white)
+![Servlet](https://img.shields.io/badge/-Servlets-007396?style=flat&logo=java&logoColor=white)
+
+
+#### Database:
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql)
+
+#### Tools & Platforms:
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
+![VS Code](https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=visual-studio-code)
+![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
+![Eclipse](https://img.shields.io/badge/-Eclipse%20IDE-2C2255?style=flat&logo=eclipseide&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
+![SQLyog](https://img.shields.io/badge/-SQLyog-4479A1?style=flat&logo=mysql&logoColor=white)
+![NetBeans](https://img.shields.io/badge/-NetBeans%20IDE-1B6AC6?style=flat&logo=apache-netbeans-ide&logoColor=white)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman)
+![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel)
+![Render](https://img.shields.io/badge/-Render-46E3B7?style=flat&logo=render)
+
+---
+
+### 🔗 Let's Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/aditya-pratap-singh-aps001/" target="_blank">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin">
+  </a>
+  <a href="mailto:singhadityapratap1004@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/-Email-c14438?style=flat&logo=gmail&logoColor=white">
+  </a>
+</p>
+
+---
+
+⭐ From [Aditya Pratap Singh](https://github.com/AdityaPratpSingh101)
